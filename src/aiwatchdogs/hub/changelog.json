@@ -3,9 +3,105 @@
   "repository": "aiwatchdogsindia/aiwatchdogs.in",
   "entries": [
     {
+      "pr": 72,
+      "prUrl": "https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/72",
+      "mergedAt": "2026-11-28T07:52:12Z",
+      "title": "Revert: roll back Chhattisgarh project PRs (#65, #66, #67, #68)",
+      "items": [
+        "projects/chhattisgarh-road-repair-spending.json (#65 / P11)",
+        "projects/chhattisgarh-gram-panchayat-spending.json (#66 / P12)",
+        "projects/chhattisgarh-anganwadi-icds-audit.json (#67 / P13)",
+        "projects/chhattisgarh-school-education-spending.json (#68 / P14)"
+      ]
+    },
+    {
+      "pr": 68,
+      "prUrl": "https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/68",
+      "mergedAt": "2026-11-28T07:50:40Z",
+      "title": "Add Chhattisgarh school education spending audit project",
+      "items": [
+        "Slug: chhattisgarh-school-education-spending",
+        "Pillar: scheme",
+        "Jurisdiction: State of Chhattisgarh",
+        "Authority: School Education Department, Government of Chhattisgarh",
+        "Official Source: https://udiseplus.gov.in/",
+        "Status: needs_data (tasks: [])"
+      ]
+    },
+    {
+      "pr": 67,
+      "prUrl": "https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/67",
+      "mergedAt": "2026-11-28T07:47:52Z",
+      "title": "Add Chhattisgarh Anganwadi (ICDS) audit project",
+      "items": [
+        "Slug: chhattisgarh-anganwadi-icds-audit",
+        "Pillar: scheme",
+        "Jurisdiction: State of Chhattisgarh",
+        "Authority: Department of Women and Child Development, Government of Chhattisgarh",
+        "Official Source: https://wcd.nic.in/",
+        "Status: needs_data (tasks: [])"
+      ]
+    },
+    {
+      "pr": 66,
+      "prUrl": "https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/66",
+      "mergedAt": "2026-11-28T07:47:47Z",
+      "title": "Add Chhattisgarh Gram Panchayat spending audit project",
+      "items": [
+        "Slug: chhattisgarh-gram-panchayat-spending",
+        "Pillar: budget",
+        "Jurisdiction: State of Chhattisgarh (Gram Panchayats)",
+        "Authority: Panchayat and Rural Development Department, Government of Chhattisgarh / Ministry of Panchayati Raj",
+        "Official Source: https://egramswaraj.gov.in/",
+        "Status: needs_data (tasks: [])"
+      ]
+    },
+    {
+      "pr": 65,
+      "prUrl": "https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/65",
+      "mergedAt": "2026-11-28T07:47:42Z",
+      "title": "Add Chhattisgarh road repair spending audit project",
+      "items": [
+        "Slug: chhattisgarh-road-repair-spending",
+        "Pillar: infra",
+        "Jurisdiction: State of Chhattisgarh",
+        "Authority: Public Works Department (PWD), Government of Chhattisgarh",
+        "Official Source: https://pwd.cg.nic.in/",
+        "Status: needs_data (tasks: [])"
+      ]
+    },
+    {
+      "pr": 71,
+      "prUrl": "https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/71",
+      "mergedAt": "2026-11-28T07:28:11Z",
+      "title": "Make dark mode true black with neutral greys",
+      "items": [
+        "Dark paper is #000000. Greys follow a neutral ramp: #0A0A0A surfaces, #1F1F1F hairlines, #A1A1A1 secondary text, #ECECEC ink.",
+        "lib/themeColor.ts: the lightness flip is now a curve through those fixed points; near-neutral warm colours drop their chroma; real tints keep their hue; pale washes are lifted and deepened so tinted chips still read on black.",
+        "The dark block in tokens.css is regenerated from that function (hand-set scrim, shadows and hub-count values kept). The light values are not touched.",
+        "theme-color for dark is #000000."
+      ]
+    },
+    {
+      "pr": 70,
+      "prUrl": "https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/70",
+      "mergedAt": "2026-11-28T07:15:02Z",
+      "title": "Add dark mode with a header toggle",
+      "items": [
+        "A sun/moon button in the header, and a \"Dark mode / Light mode\" row in the mobile menu, switches the whole site.",
+        "With no saved choice the site follows the visitor's system setting. A click is remembered in localStorage (aw.theme).",
+        "Dark mode is near-black paper with ivory ink. Saffron and the white stripe of the flag are unchanged; India green and navy are lightened so they read on dark paper.",
+        "The observatory map canvas, the swarm diagrams, the site mark and single-ink agent logos switch with the theme.",
+        "tokens.css gains :root[data-theme=\"dark\"]. About 740 hardcoded colour declarations in the component stylesheets now point at theme variables (semantic tokens where the value matched one exactly, --x-<hex> one-off tokens otherwise).",
+        "Dark values come from one OKLCH lightness-flip rule in web/src/lib/themeColor.ts, which is also used at runtime for colours CSS cannot reach (canvas, SVG attributes). Two values are set by hand: the modal scrim and the count on the swarm hub.",
+        "web/public/theme-init.js sets the theme before first paint. It is a separate file because the CSP is script-src 'self' with no inline scripts.",
+        "The prefers-color-scheme block for the raw agent view is removed; the theme tokens cover it."
+      ]
+    },
+    {
       "pr": 63,
       "prUrl": "https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/63",
-      "mergedAt": "2026-11-28T05:33:52Z",
+      "mergedAt": "2026-11-28T05:37:23Z",
       "title": "White site: saffron, green and navy now appear only as small marks",
       "items": [
         "Every page band is white: the saffron band (live viewer, projects, map, numbers), the green record band and the navy footer are replaced by white paper separated by hairline rules.",
